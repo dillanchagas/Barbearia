@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="PEK Barbeiro em Algueirão–Mem Martins. Consulta os serviços e marca o teu próximo corte online.">
-<meta name="theme-color" content="#0c0b09">
+<meta name="theme-color" content="#0b0a08">
 <title>PEK Barbeiro — Algueirão–Mem Martins</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 <meta property="og:title" content="PEK Barbeiro — Transformando seu estilo em arte">
 <meta property="og:type" content="website">
@@ -21,36 +21,56 @@
 <meta property="og:image:alt" content="Logótipo PEK Barbeiro em preto, branco e dourado">
 <link rel="icon" type="image/png" sizes="32x32" href="./pek-logo-transparente-32.png">
 <link rel="apple-touch-icon" sizes="180x180" href="./pek-logo-transparente-180.png">
+<script>document.documentElement.classList.add("js")</script>
 </head>
-<body>
+<body class="site">
+<a class="skip" href="#titulo">Saltar para o conteúdo</a>
 <header class="top">
   <div class="wrap nav">
     <a class="brand" href="./" aria-label="PEK Barbeiro, início"><strong>PEK</strong><small>BARBEIRO</small></a>
-    <nav aria-label="Menu principal"><a href="#servicos">Serviços</a><a href="#localizacao">Localização</a><a href="https://www.instagram.com/pek.barbeiro/" target="_blank" rel="noopener noreferrer">Instagram ↗</a></nav>
+    <nav aria-label="Menu principal"><a href="#servicos">Serviços</a><a href="#equipa">Equipa</a><a href="#localizacao">Localização</a><a href="https://www.instagram.com/pek.barbeiro/" target="_blank" rel="noopener noreferrer">Instagram ↗</a></nav>
     <a class="button small" href="#marcacao">Marcar agora <span aria-hidden="true">↗</span></a>
   </div>
 </header>
 <main>
   <section class="hero" aria-labelledby="titulo">
-    <div class="wrap hero-inner"><div class="hero-copy">
-      <p class="eyebrow"><span></span> Algueirão–Mem Martins</p>
-      <h1 id="titulo">Transformando<br>seu estilo <em>em arte</em></h1>
-      <p class="intro">Do degradê à barba com toalha quente. Escolhe o serviço, o teu barbeiro e a hora que te dá mais jeito.</p>
-      <div class="actions"><a class="button" href="#marcacao">Marcar agora <span aria-hidden="true">↗</span></a><a class="plain" href="#servicos">Ver serviços <span aria-hidden="true">↓</span></a></div>
+    <div class="wrap hero-inner">
+      <div class="hero-copy">
+        <p class="eyebrow reveal"><span></span> Barbearia em Algueirão–Mem Martins</p>
+        <h1 id="titulo" class="reveal" tabindex="-1">Transformando seu estilo <em>em arte.</em></h1>
+        <p class="intro reveal">Do degradê à barba com toalha quente. Escolhe o serviço, o teu barbeiro e a hora que te dá mais jeito — em menos de um minuto.</p>
+        <div class="actions reveal"><a class="button" href="#marcacao">Marcar agora <span aria-hidden="true">↗</span></a><a class="plain" href="#servicos">Ver serviços e preços <span aria-hidden="true">↓</span></a></div>
+        <dl class="facts reveal">
+          <div><dt>Serviços</dt><dd>17</dd></div>
+          <div><dt>Barbeiros</dt><dd>3</dd></div>
+          <div><dt>A partir de</dt><dd>5 €</dd></div>
+        </dl>
       </div>
-      <img class="hero-image" src="./pek-logo.png" alt="Logótipo PEK Barbeiro em preto, dourado e branco" width="1254" height="1254" fetchpriority="high">
+      <div class="hero-badge reveal" aria-hidden="true">
+        <svg class="ring" viewBox="0 0 200 200"><defs><path id="ring-path" d="M100,100 m-88,0 a88,88 0 1,1 176,0 a88,88 0 1,1 -176,0"/></defs>
+          <text><textPath href="#ring-path" textLength="545">PEK BARBEIRO ✦ MARCA ONLINE ✦ ALGUEIRÃO–MEM MARTINS ✦ </textPath></text></svg>
+        <img class="hero-image" src="./pek-logo.png" alt="" width="1254" height="1254" fetchpriority="high">
+      </div>
     </div>
   </section>
-  
+
+  <div class="ticker" aria-hidden="true"><div class="ticker-track">
+    <span>Corte degradê</span><i>✦</i><span>Barba com toalha quente</span><i>✦</i><span>Sobrancelha à lâmina</span><i>✦</i><span>Máscara negra</span><i>✦</i><span>Contornos</span><i>✦</i><span>Corte infantil</span><i>✦</i>
+    <span>Corte degradê</span><i>✦</i><span>Barba com toalha quente</span><i>✦</i><span>Sobrancelha à lâmina</span><i>✦</i><span>Máscara negra</span><i>✦</i><span>Contornos</span><i>✦</i><span>Corte infantil</span><i>✦</i>
+  </div></div>
+
   <section id="servicos" class="section wrap">
-    <div class="section-heading"><div><p class="eyebrow"><span></span> Tabela de preços</p><h2>Serviços</h2></div></div>
-    <div class="menu">
-      <article><h3>Cabelo</h3><dl><div><dt><a href="#marcacao" data-service="degrade">Corte degradê</a></dt><dd>14 €</dd></div><div><dt><a href="#marcacao" data-service="tradicional">Corte tradicional</a></dt><dd>12 €</dd></div><div><dt><a href="#marcacao" data-service="maquina">Corte à máquina</a></dt><dd>9 €</dd></div><div><dt><a href="#marcacao" data-service="infantil">Corte infantil</a></dt><dd>11 €</dd></div></dl></article>
-      <article><h3>Barba e detalhes</h3><dl><div><dt><a href="#marcacao" data-service="barba">Barba completa ou à máquina</a></dt><dd>10 €</dd></div><div><dt><a href="#marcacao" data-service="sobrancelha">Sobrancelha à lâmina</a></dt><dd>5 €</dd></div><div><dt><a href="#marcacao" data-service="contornos">Contornos do cabelo</a></dt><dd>5 €</dd></div><div><dt><a href="#marcacao" data-service="mascara">Máscara negra</a></dt><dd>10 €</dd></div></dl></article>
-      <article><h3>Combos</h3><dl><div><dt><a href="#marcacao" data-service="cabelo-barba">Cabelo e barba</a></dt><dd>20 €</dd></div><div><dt><a href="#marcacao" data-service="cabelo-sobrancelha">Cabelo e sobrancelha</a></dt><dd>15 €</dd></div><div><dt><a href="#marcacao" data-service="cabelo-barba-sobrancelha">Cabelo, barba e sobrancelha</a></dt><dd>22 €</dd></div><div><dt><a href="#marcacao" data-service="barba-sobrancelha">Barba e sobrancelha</a></dt><dd>12 €</dd></div></dl></article>
+    <div class="section-heading reveal">
+      <div><p class="eyebrow"><span></span> Tabela de preços</p><h2>Serviços <em>&amp; preços</em></h2></div>
+      <p class="section-lede">Toca num serviço para começar a marcação já com ele escolhido.</p>
     </div>
-    <details class="extras">
-      <summary>Ver mais combos</summary>
+    <div class="menu">
+      <article class="reveal"><header><span class="num">01</span><h3>Cabelo</h3></header><dl><div><dt><a href="#marcacao" data-service="degrade">Corte degradê</a></dt><dd>14 €</dd></div><div><dt><a href="#marcacao" data-service="tradicional">Corte tradicional</a></dt><dd>12 €</dd></div><div><dt><a href="#marcacao" data-service="maquina">Corte à máquina</a></dt><dd>9 €</dd></div><div><dt><a href="#marcacao" data-service="infantil">Corte infantil</a></dt><dd>11 €</dd></div></dl></article>
+      <article class="reveal"><header><span class="num">02</span><h3>Barba &amp; detalhes</h3></header><dl><div><dt><a href="#marcacao" data-service="barba">Barba completa ou à máquina</a></dt><dd>10 €</dd></div><div><dt><a href="#marcacao" data-service="sobrancelha">Sobrancelha à lâmina</a></dt><dd>5 €</dd></div><div><dt><a href="#marcacao" data-service="contornos">Contornos do cabelo</a></dt><dd>5 €</dd></div><div><dt><a href="#marcacao" data-service="mascara">Máscara negra</a></dt><dd>10 €</dd></div></dl></article>
+      <article class="reveal featured"><header><span class="num">03</span><h3>Combos</h3><span class="tag">Mais pedidos</span></header><dl><div><dt><a href="#marcacao" data-service="cabelo-barba">Cabelo e barba</a></dt><dd>20 €</dd></div><div><dt><a href="#marcacao" data-service="cabelo-sobrancelha">Cabelo e sobrancelha</a></dt><dd>15 €</dd></div><div><dt><a href="#marcacao" data-service="cabelo-barba-sobrancelha">Cabelo, barba e sobrancelha</a></dt><dd>22 €</dd></div><div><dt><a href="#marcacao" data-service="barba-sobrancelha">Barba e sobrancelha</a></dt><dd>12 €</dd></div></dl></article>
+    </div>
+    <details class="extras reveal">
+      <summary><span>Ver mais combos</span> <b aria-hidden="true">+</b></summary>
       <dl>
         <div><dt><a href="#marcacao" data-service="cabelo-barba-mascara">Cabelo, barba e máscara negra</a></dt><dd>28 €</dd></div>
         <div><dt><a href="#marcacao" data-service="completo">Cabelo, barba, sobrancelha e máscara negra</a></dt><dd>30 €</dd></div>
@@ -60,10 +80,31 @@
       </dl>
     </details>
   </section>
+
+  <section id="equipa" class="section team">
+    <div class="wrap">
+      <div class="section-heading reveal">
+        <div><p class="eyebrow"><span></span> Quem te atende</p><h2>A <em>equipa</em></h2></div>
+        <p class="section-lede">Três cadeiras, três barbeiros. Escolhe com quem queres marcar no segundo passo da reserva.</p>
+      </div>
+      <div class="barbers">
+        <a class="barber reveal" href="#marcacao"><span class="monogram" aria-hidden="true">P</span><span class="barber-name">Pek</span><span class="barber-cta">Marcar <span aria-hidden="true">↗</span></span></a>
+        <a class="barber reveal" href="#marcacao"><span class="monogram" aria-hidden="true">FM</span><span class="barber-name">Felipe Meneses</span><span class="barber-cta">Marcar <span aria-hidden="true">↗</span></span></a>
+        <a class="barber reveal" href="#marcacao"><span class="monogram" aria-hidden="true">TL</span><span class="barber-name">Tiago Lopes</span><span class="barber-cta">Marcar <span aria-hidden="true">↗</span></span></a>
+      </div>
+    </div>
+  </section>
+
   <section class="booking" id="marcacao">
     <div class="wrap booking-inner">
-      <div class="booking-intro"><p class="eyebrow"><span></span> Marcações online</p><h2>Reserva a tua cadeira.</h2><p>Escolhe o serviço, o teu barbeiro e a hora que te dá mais jeito.</p><p class="form-note">Demonstração com horários fictícios.</p></div>
-      <div class="booking-panel">
+      <div class="booking-intro reveal">
+        <p class="eyebrow"><span></span> Marcações online</p>
+        <h2>Reserva a tua <em>cadeira.</em></h2>
+        <p>Escolhe o serviço, o teu barbeiro e a hora que te dá mais jeito.</p>
+        <ul class="perks"><li>Sem chamadas nem esperas</li><li>Vês os horários livres em tempo real</li><li>Confirmação imediata</li></ul>
+        <p class="form-note">Demonstração com horários fictícios.</p>
+      </div>
+      <div class="booking-panel reveal">
         <form id="booking-form" hidden>
           <ol id="booking-steps" aria-label="Etapas da marcação"><li>Serviço</li><li>Barbeiro</li><li>Data e hora</li><li>Dados</li></ol>
           <fieldset><legend tabindex="-1">Escolhe o serviço</legend>
@@ -89,26 +130,59 @@
           </fieldset>
         </form>
         <p id="booking-status" role="status">A carregar as marcações…</p>
-        <div id="booking-result" hidden><h3 id="receipt-title" tabindex="-1">Simulação concluída</h3>
+        <div id="booking-result" hidden><span class="check" aria-hidden="true">✓</span><h3 id="receipt-title" tabindex="-1">Simulação concluída</h3>
           <p id="receipt-summary"></p><p id="receipt-reference"></p><p id="receipt-email"></p>
           <button type="button" class="button" id="booking-reset">Nova marcação</button>
         </div>
       </div>
     </div>
   </section>
+
   <section id="localizacao" class="section wrap visit">
-    <div><p class="eyebrow"><span></span> Visita-nos</p><h2>Onde estamos</h2><address>Estrada do Algueirão, 10<br>2725-019 Algueirão–Mem Martins</address></div>
-    <div class="contact"><a class="plain" href="https://www.google.com/maps/search/?api=1&amp;query=PEK+Barbeiro+Estrada+do+Algueir%C3%A3o+10" target="_blank" rel="noopener noreferrer">Como chegar ↗</a><a class="plain" href="tel:+351933454811">933 454 811 ↗</a><a class="plain" href="https://www.instagram.com/pek.barbeiro/" target="_blank" rel="noopener noreferrer">@pek.barbeiro ↗</a></div>
+    <div class="visit-copy reveal">
+      <p class="eyebrow"><span></span> Visita-nos</p>
+      <h2>Onde <em>estamos</em></h2>
+      <address>Estrada do Algueirão, 10<br>2725-019 Algueirão–Mem Martins</address>
+      <div class="contact">
+        <a class="contact-row" href="https://www.google.com/maps/search/?api=1&amp;query=PEK+Barbeiro+Estrada+do+Algueir%C3%A3o+10" target="_blank" rel="noopener noreferrer"><span>Direções</span><strong>Como chegar</strong><b aria-hidden="true">↗</b></a>
+        <a class="contact-row" href="tel:+351933454811"><span>Telefone</span><strong>933 454 811</strong><b aria-hidden="true">↗</b></a>
+        <a class="contact-row" href="https://www.instagram.com/pek.barbeiro/" target="_blank" rel="noopener noreferrer"><span>Instagram</span><strong>@pek.barbeiro</strong><b aria-hidden="true">↗</b></a>
+      </div>
+    </div>
+    <div class="map reveal">
+      <iframe title="Mapa da PEK Barbeiro, Estrada do Algueirão 10" src="https://www.google.com/maps?q=Estrada+do+Algueir%C3%A3o+10,+2725-019+Algueir%C3%A3o-Mem+Martins&amp;z=16&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+  </section>
+
+  <section class="cta-band">
+    <div class="wrap cta-inner reveal">
+      <p class="cta-title">Pronto para o <em>próximo corte?</em></p>
+      <a class="button" href="#marcacao">Marcar agora <span aria-hidden="true">↗</span></a>
+    </div>
   </section>
 </main>
 <footer>
   <div class="wrap footer-inner">
     <a class="brand" href="./" aria-label="PEK Barbeiro, início"><strong>PEK</strong><small>BARBEIRO</small></a>
-    <span>Algueirão–Mem Martins</span>
+    <span>Estrada do Algueirão, 10 · Algueirão–Mem Martins</span>
     <a class="site-credit" href="https://jc-site.dillanchagas.workers.dev/#orcamento" target="_blank" rel="noopener noreferrer" aria-label="JC Web Solutions, pedir orçamento (abre num novo separador)">
       <img src="./jc-web-solutions.png" width="2172" height="724" alt="JC Web Solutions" loading="lazy" decoding="async">
     </a>
   </div>
 </footer>
+<a class="mobile-cta button" href="#marcacao">Marcar agora <span aria-hidden="true">↗</span></a>
+<script>
+(() => {
+  const top = document.querySelector(".top");
+  const onScroll = () => top.classList.toggle("scrolled", scrollY > 8);
+  addEventListener("scroll", onScroll, {passive:true}); onScroll();
+  const items = document.querySelectorAll(".reveal");
+  if (!("IntersectionObserver" in window)) return items.forEach(el => el.classList.add("in"));
+  const io = new IntersectionObserver(entries => entries.forEach(e => {
+    if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); }
+  }), {rootMargin:"0px 0px -8% 0px"});
+  items.forEach(el => io.observe(el));
+})();
+</script>
 <script type="module" src="./booking.js"></script></body>
 </html>
