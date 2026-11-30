@@ -18,6 +18,16 @@
     "C:/Users/Carlos/Documents/GitHub/Barbearia/dist/server/index.js"
    ],
    "port": 4174
+  },
+  {
+   "name": "logo",
+   "runtimeExecutable": "node",
+   "runtimeArgs": [
+    "C:/Users/Carlos/AppData/Local/Temp/claude/0f4a9dcf0aa1d1fb/0dd8f8f9-132a-456e-bfce-d79b87738044/scratchpad/gen-server.mjs",
+    "C:/Users/Carlos/AppData/Local/Temp/claude/0f4a9dcf0aa1d1fb/0dd8f8f9-132a-456e-bfce-d79b87738044/scratchpad/logo",
+    "C:/Users/Carlos/Documents/GitHub/Barbearia/docs"
+   ],
+   "port": 4175
   }
  ]
 }
