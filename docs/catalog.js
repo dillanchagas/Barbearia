@@ -1,5 +1,5 @@
 export const barbers = [
-  { id: "pek", name: "Pek" }, { id: "felipe", name: "Felipe Meneses" }, { id: "tiago", name: "Tiago Lopes" }
+  { id: "souza", name: "Souza" }, { id: "felipe", name: "Felipe Meneses" }, { id: "tiago", name: "Tiago Lopes" }
 ];
 export const services = [
   ["maquina", "Corte à máquina", 9, 30], ["degrade", "Corte degradê", 14, 45],

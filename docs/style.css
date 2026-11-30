@@ -1,4 +1,4 @@
-/* ===== PEK Barbeiro — tokens ===== */
+/* ===== Barbearia Souza — tokens ===== */
 :root{
   color-scheme:dark;
   --bg:#0b0a08;--bg-2:#110f0b;--surface:#16130e;--surface-2:#1d1913;
@@ -79,10 +79,10 @@ h3{font-size:1.9rem;letter-spacing:0}
 .facts dt{color:var(--muted);font-size:.75rem;text-transform:uppercase;letter-spacing:.16em;font-weight:700}
 .facts dd{margin:0;font:900 2.6rem/1 var(--display);color:var(--ink)}
 .hero-badge{position:relative;width:min(100%,500px);aspect-ratio:1;margin-inline:auto;display:grid;place-items:center}
-.hero-badge::before{content:"";position:absolute;inset:6%;border-radius:50%;border:1px solid var(--line-2);background:radial-gradient(circle,rgba(214,165,83,.12),transparent 65%)}
+.hero-badge::before{content:"";position:absolute;inset:2%;border-radius:50%;background:radial-gradient(circle,rgba(214,165,83,.12),transparent 65%)}
 .ring{position:absolute;inset:0;width:100%;height:100%;animation:spin 38s linear infinite}
 .ring text{font:800 9.5px var(--sans);letter-spacing:.22em;fill:var(--accent)}
-.hero-image{position:relative;display:block;width:72%;height:auto;filter:drop-shadow(0 24px 50px rgba(0,0,0,.6));animation:float 7s ease-in-out infinite}
+.hero-image{position:relative;display:block;width:88%;height:auto;filter:drop-shadow(0 24px 50px rgba(0,0,0,.6));animation:float 7s ease-in-out infinite}
 @keyframes spin{to{transform:rotate(360deg)}}
 @keyframes float{50%{transform:translateY(-10px)}}
 
