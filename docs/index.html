@@ -21,7 +21,7 @@
 <meta property="og:image:alt" content="Logótipo PEK Barbeiro em preto, branco e dourado">
 <link rel="icon" type="image/png" sizes="32x32" href="./pek-logo-transparente-32.png">
 <link rel="apple-touch-icon" sizes="180x180" href="./pek-logo-transparente-180.png">
-<script>document.documentElement.classList.add("js")</script>
+<script src="site.js"></script>
 </head>
 <body class="site">
 <a class="skip" href="#titulo">Saltar para o conteúdo</a>
@@ -171,18 +171,5 @@
   </div>
 </footer>
 <a class="mobile-cta button" href="#marcacao">Marcar agora <span aria-hidden="true">↗</span></a>
-<script>
-(() => {
-  const top = document.querySelector(".top");
-  const onScroll = () => top.classList.toggle("scrolled", scrollY > 8);
-  addEventListener("scroll", onScroll, {passive:true}); onScroll();
-  const items = document.querySelectorAll(".reveal");
-  if (!("IntersectionObserver" in window)) return items.forEach(el => el.classList.add("in"));
-  const io = new IntersectionObserver(entries => entries.forEach(e => {
-    if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); }
-  }), {rootMargin:"0px 0px -8% 0px"});
-  items.forEach(el => io.observe(el));
-})();
-</script>
 <script type="module" src="./booking.js"></script></body>
 </html>

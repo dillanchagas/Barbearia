@@ -4,6 +4,7 @@ const files = [
   ["/", "text/html; charset=utf-8", "web/index.html"],
   ["/equipa", "text/html; charset=utf-8", "worker/staff.html"],
   ["/style.css", "text/css; charset=utf-8", "web/style.css"],
+  ["/site.js", "text/javascript; charset=utf-8", "web/site.js"],
   ["/booking.js", "text/javascript; charset=utf-8", "worker/booking.js"],
   ["/staff.js", "text/javascript; charset=utf-8", "worker/staff.js"],
   ["/pek-logo.png", "image/png", "web/pek-logo.png"],
